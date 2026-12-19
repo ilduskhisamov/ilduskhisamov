@@ -1,12 +1,20 @@
-### **Hi there** 👋
+# Hi there, I'm Ildus! 👋
 
-### **My name is Ildus** 🙋
+I'm a **Data Analyst** currently working in the telecommunications industry. I focus on subscriber behavior, marketing campaign effectiveness, and data-driven decision-making.
 
-I'm Juniour Data Analyst. Passionate about dashboards creation, product/marketing metrics and user behaviour analysis. A dedicated learner of the latest tools and methodologies committed, to applying my knowledge and skills to benefit to the organization I'll serve.
+## What I do
 
-Languages and Tools:
+- Design and analyze A/B tests, including sample size estimation and statistical significance testing.
+- Evaluate the impact of marketing campaigns on ARPU, retention, churn, and customer behavior.
+- Perform cohort analysis and customer segmentation.
+- Automate analytical workflows and statistical reporting with Python and SQL.
+- Build data marts and BI dashboards to monitor business performance.
 
-- Python - Pandas, Numpy, SciPy, Matplotlib, Seaborn, Plotly
-- SQL - PostgreSQL, MySQL, Clickhouse
-- Dashboards -  Tableau, PowerBI, Yandex DataLens
-- Tools - Jupiter, Collab, Git, Docker, Redash, DBeaver, Яндекс.Метрика
+## Tech stack
+
+- **Python:** pandas, NumPy, SciPy, Matplotlib, Seaborn, Plotly
+- **SQL:** Teradata, PostgreSQL, MySQL, ClickHouse
+- **BI & Visualization:** FineBI, Tableau, Power BI, Sigla, Yandex DataLens
+- **Tools:** Git, Apache Airflow, Docker, Jupyter Notebook, Google Colab, PyCharm, DBeaver, Redash, Yandex Metrica
+
+I'm interested in experimentation, product analytics, and turning complex data into actionable business insights.

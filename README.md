@@ -1,20 +1,55 @@
+
 # Hi there, I'm Ildus! 👋
 
-I'm a **Data Analyst** currently working in the telecommunications industry. I focus on subscriber behavior, marketing campaign effectiveness, and data-driven decision-making.
+## 👨‍💻 About Me
 
-## What I do
+I'm a **Data Analyst** currently working in the telecommunications industry, specializing in customer behavior analysis, marketing analytics, and experimentation.
 
-- Design and analyze A/B tests, including sample size estimation and statistical significance testing.
-- Evaluate the impact of marketing campaigns on ARPU, retention, churn, and customer behavior.
-- Perform cohort analysis and customer segmentation.
-- Automate analytical workflows and statistical reporting with Python and SQL.
-- Build data marts and BI dashboards to monitor business performance.
+I use data to evaluate business performance, identify growth opportunities, and support data-driven decision-making.
 
-## Tech stack
+## 📊 What I Do
 
-- **Python:** pandas, NumPy, SciPy, Matplotlib, Seaborn, Plotly
-- **SQL:** Teradata, PostgreSQL, MySQL, ClickHouse
-- **BI & Visualization:** FineBI, Tableau, Power BI, Sigla, Yandex DataLens
-- **Tools:** Git, Apache Airflow, Docker, Jupyter Notebook, Google Colab, PyCharm, DBeaver, Redash, Yandex Metrica
+- Design and analyze A/B tests, including hypothesis testing, sample size estimation, MDE, statistical power, and significance testing.
+- Evaluate the effectiveness of marketing campaigns and product offers.
+- Analyze key business metrics: ARPU, retention, churn, conversion, and customer activity.
+- Perform cohort analysis, customer segmentation, and behavioral analysis.
+- Develop data marts, SQL procedures, and automated analytical workflows.
+- Build interactive BI dashboards and automated reports.
+- Translate analytical findings into actionable business insights.
 
-I'm interested in experimentation, product analytics, and turning complex data into actionable business insights.
+## 🛠️ Languages & Tools
+
+**Programming & Data Analysis**
+- Python: pandas, NumPy, SciPy, Matplotlib, Seaborn, Plotly
+
+**Databases & SQL**
+- Teradata, PostgreSQL, MySQL, ClickHouse
+
+**Business Intelligence & Data Visualization**
+- FineBI, Tableau, Power BI, Sigla, Yandex DataLens
+
+**Workflow Automation & Development**
+- Apache Airflow, Git, Docker
+
+**Development & Analytics Tools**
+- Jupyter Notebook, Google Colab, PyCharm, DBeaver, Redash, Yandex Metrica
+
+## 🎯 Professional Interests
+
+- Product Analytics
+- Marketing Analytics
+- Game Analytics
+- A/B Testing & Experimentation
+- Causal Inference
+- Applied Statistics
+- Machine Learning
+
+## 🌱 Currently Learning
+
+- Advanced experimentation and causal inference methods
+- Machine learning and predictive analytics
+- Game analytics and player behavior
+
+## 🤝 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=social&logo=linkedin)](https://www.linkedin.com/in/ильдус-хисамов-9489a3296/)

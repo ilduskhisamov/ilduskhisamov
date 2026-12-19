@@ -52,7 +52,7 @@ I use data to evaluate business performance, identify growth opportunities, and 
 
 ## 🤝 Connect with Me
 
-<a href="https://www.linkedin.com/in/ильдус-хисамов-9489a3296/"><img src="icons/linkedin.svg" width="40" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/ilduskhisamov/"><img src="icons/linkedin.svg" width="40" alt="LinkedIn"/></a>
 <a href="https://t.me/aqtoban"><img src="icons/telegram.svg" width="40" alt="Telegram"/></a>
 <a href="mailto:ildus.khisamov98@gmail.com"><img src="icons/email.svg" width="40" alt="Email"/></a>
 

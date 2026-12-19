@@ -52,4 +52,4 @@ I use data to evaluate business performance, identify growth opportunities, and 
 
 ## 🤝 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=social&logo=linkedin)](https://www.linkedin.com/in/ильдус-хисамов-9489a3296/)
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="35" height="35" alt="LinkedIn"/>](https://www.linkedin.com/in/ильдус-хисамов-9489a3296/)
